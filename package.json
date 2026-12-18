@@ -1,0 +1,33 @@
+{
+  "name": "nuxt-shop",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "contract:emit": "prisma contract emit"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@prisma/orm-family-sql": "^8.0.0-rc.28",
+    "@prisma/orm-framework": "^8.0.0-rc.28",
+    "@prisma/orm-postgres": "^8.0.0-rc.28",
+    "@prisma/orm-target-postgres": "^8.0.0-rc.28",
+    "@prisma/orm-toolchain": "^8.0.0-rc.28",
+    "@types/pg": "^8.23.1",
+    "dotenv": "^18.0.10",
+    "nuxt": "^4.7.1",
+    "pg": "^8.23.1",
+    "temporal-polyfill": "^1.0.9",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@prisma/client": "^7.10.1",
+    "@types/node": "^26.6.11",
+    "prisma": "^8.0.0-rc.43"
+  }
+}
