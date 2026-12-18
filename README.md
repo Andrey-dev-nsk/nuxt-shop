@@ -1,75 +1,20 @@
-# Nuxt Minimal Starter
+# snazzywear — Интернет-магазин одежды
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Учебный full-stack проект интернет-магазина по макету из Figma.
 
-## Setup
+## Стек технологий
+- **Frontend:** Nuxt 4, Vue 3, TypeScript, Tailwind CSS
+- **Backend:** Nuxt Nitro Server API
+- **Database:** PostgreSQL 18 + Prisma 8
 
-Make sure to install dependencies:
+## Локальный запуск
 
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+1. Установить зависимости:
+   ```bash
+   npm install
+   ```
+2. Настроить подключение к PostgreSQL в файле `.env` (`DATABASE_URL`).
+3. Запустить сервер разработки:
+   ```bash
+   npm run dev
+   ```
