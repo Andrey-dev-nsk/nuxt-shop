@@ -14,7 +14,6 @@ withDefaults(
   }
 )
 
-// Состояние формы подписки на рассылку (связано с нашим бэкендом POST /api/newsletter)
 const email = ref('')
 const statusMessage = ref('')
 const isLoading = ref(false)
@@ -47,7 +46,6 @@ async function handleSubscribe() {
         Sign up for the newsletter
       </h2>
 
-      <!-- Прямоугольный инпут с тонкой рамкой и стрелкой справа внутри поля -->
       <form
         class="mt-8 flex w-full items-center border border-neutral-700 bg-transparent px-4 py-3 transition-colors focus-within:border-white"
         @submit.prevent="handleSubscribe"
@@ -71,7 +69,6 @@ async function handleSubscribe() {
         </button>
       </form>
 
-      <!-- Сообщение от сервера после отправки email -->
       <p v-if="statusMessage" class="mt-3 text-xs text-emerald-400">
         {{ statusMessage }}
       </p>
@@ -95,14 +92,12 @@ async function handleSubscribe() {
         </p>
 
         <div class="mt-6 flex items-center gap-4 text-white">
-          <!-- Facebook -->
           <a href="#" aria-label="Facebook" class="transition-opacity hover:opacity-70">
             <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
               <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z" />
             </svg>
           </a>
 
-          <!-- Instagram -->
           <a href="#" aria-label="Instagram" class="transition-opacity hover:opacity-70">
             <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
               <rect width="18" height="18" x="3" y="3" rx="5" />
@@ -111,7 +106,6 @@ async function handleSubscribe() {
             </svg>
           </a>
 
-          <!-- X (Twitter) -->
           <a href="#" aria-label="X" class="transition-opacity hover:opacity-70">
             <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -155,11 +149,31 @@ async function handleSubscribe() {
         <div>
           <h3 class="text-xs font-medium text-white">Information</h3>
           <ul class="mt-4 space-y-3 text-xs text-neutral-400">
-            <li class="cursor-pointer transition-colors hover:text-white">FAQ</li>
-            <li class="cursor-pointer transition-colors hover:text-white">Returns &amp; Refunds</li>
-            <li class="cursor-pointer transition-colors hover:text-white">Payments</li>
-            <li class="cursor-pointer transition-colors hover:text-white">Privacy Policy</li>
-            <li class="cursor-pointer transition-colors hover:text-white">Regulations</li>
+            <li>
+              <NuxtLink to="/info/faq" class="transition-colors hover:text-white">
+                FAQ
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/info/returns" class="transition-colors hover:text-white">
+                Returns &amp; Refunds
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/info/payments" class="transition-colors hover:text-white">
+                Payments
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/info/privacy" class="transition-colors hover:text-white">
+                Privacy Policy
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/info/regulations" class="transition-colors hover:text-white">
+                Regulations
+              </NuxtLink>
+            </li>
           </ul>
         </div>
       </div>
