@@ -2,11 +2,8 @@
 
 Минималистичный интернет-магазин современной одежды и аксессуаров, построенный на базе **Nuxt 4**, **TypeScript**, **Tailwind CSS** и **Prisma ORM**. Проект включает полный цикл покупки: от просмотра каталога и поиска до управления корзиной, оформления заказа и синхронизации истории покупок в профиле пользователя.
 
-![Nuxt](https://shields.io)
-![Vue.js](https://shields.io)
-![TypeScript](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Prisma](https://shields.io)
+🟢 **Nuxt 4** &nbsp;|&nbsp; 💚 **Vue 3** &nbsp;|&nbsp; 🔷 **TypeScript 5** &nbsp;|&nbsp; 🎨 **Tailwind CSS** &nbsp;|&nbsp; 🔺 **Prisma 6**
+
 
 ---
 
